@@ -1,0 +1,23 @@
+{
+  "builds": [
+    {
+      "name": "ubuntu",
+      "builder_type": "docker",
+      "build_time": 1780646281,
+      "files": null,
+      "artifact_id": "sha256:f9753aa4be841e5976c5fa0deed66fd3a196f570519d1b4655493dc909b70090",
+      "packer_run_uuid": "fbe2417d-6665-b1e5-c4bf-d2298381180c",
+      "custom_data": null
+    },
+    {
+      "name": "ubuntu",
+      "builder_type": "docker",
+      "build_time": 1780646551,
+      "files": null,
+      "artifact_id": "sha256:e590973c2e59faffdb5d04447d4c6419261f8e7eb91394d40bf7edc256b5ca5c",
+      "packer_run_uuid": "edc7c3b0-9498-f13b-4342-8070d3e06069",
+      "custom_data": null
+    }
+  ],
+  "last_run_uuid": "edc7c3b0-9498-f13b-4342-8070d3e06069"
+}
